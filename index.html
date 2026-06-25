@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SARTORIQUE — Wear the Silence</title>
+<meta name="description" content="Sartorique. Cinematic luxury fashion. Atelier-made garments in ivory, charcoal and brass." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="ivory">
+
+  <!-- ░░ PRELOADER ░░ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <span class="preloader-word">S A R T O R I Q U E</span>
+      <span class="preloader-count" id="preCount">00</span>
+    </div>
+    <div class="preloader-veil"></div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-label" id="cursorLabel"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="#">SARTORIQUE</a>
+    <nav class="nav-links">
+      <a href="#collection" data-hover>Collection</a>
+      <a href="#editorial" data-hover>Editorial</a>
+      <a href="#piece" data-hover>The Piece</a>
+    </nav>
+    <a class="nav-cart" href="#" data-hover>Bag <sup>0</sup></a>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO ░░ -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline
+          poster="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2000&auto=format&fit=crop">
+          <source src="https://videos.pexels.com/video-files/5822763/5822763-uhd_2560_1440_24fps.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-grain"></div>
+        <div class="hero-shade"></div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="hero-eyebrow reveal-up">Atelier Collection · № 04</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Wear</span></span>
+          <span class="line"><span class="word">the&nbsp;<em>Silence</em></span></span>
+        </h1>
+        <p class="hero-sub reveal-up">Garments cut for the space between moments.</p>
+      </div>
+
+      <div class="hero-foot">
+        <span>Ivory · Charcoal · Brass</span>
+        <span class="hero-scrollcue">Scroll<span class="cue-line"></span></span>
+        <span>Paris — Manila</span>
+      </div>
+    </section>
+
+    <!-- ░░ MARQUEE ░░ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>Sartorique — Autumn Quiet — Hand-finished — Limited Numbers — </span>
+        <span>Sartorique — Autumn Quiet — Hand-finished — Limited Numbers — </span>
+      </div>
+    </div>
+
+    <!-- ░░ MANIFESTO ░░ -->
+    <section class="manifesto">
+      <p class="manifesto-text" id="manifesto">
+        We do not dress bodies. We dress the pause before a word is spoken —
+        the held breath, the slow turn, the room that goes quiet when you enter it.
+      </p>
+    </section>
+
+    <!-- ░░ COLLECTION — horizontal scroll ░░ -->
+    <section class="collection" id="collection">
+      <div class="collection-pin">
+        <div class="collection-head">
+          <h2 class="section-title">The Collection</h2>
+          <span class="collection-index" id="colIndex">01 / 05</span>
+        </div>
+        <div class="collection-track" id="colTrack">
+
+          <article class="card" data-hover-label="View">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200&auto=format&fit=crop" alt="The Vestige Coat" /></div>
+            <div class="card-meta"><h3>The Vestige Coat</h3><span>₱ 42,800</span></div>
+            <span class="card-no">№ 01</span>
+          </article>
+
+          <article class="card" data-hover-label="View">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop" alt="Hour Blouse" /></div>
+            <div class="card-meta"><h3>Hour Blouse</h3><span>₱ 18,400</span></div>
+            <span class="card-no">№ 02</span>
+          </article>
+
+          <article class="card" data-hover-label="View">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?q=80&w=1200&auto=format&fit=crop" alt="Brass Hour Trouser" /></div>
+            <div class="card-meta"><h3>Brass Hour Trouser</h3><span>₱ 21,200</span></div>
+            <span class="card-no">№ 03</span>
+          </article>
+
+          <article class="card" data-hover-label="View">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop" alt="Quiet Slip Dress" /></div>
+            <div class="card-meta"><h3>Quiet Slip Dress</h3><span>₱ 26,600</span></div>
+            <span class="card-no">№ 04</span>
+          </article>
+
+          <article class="card" data-hover-label="View">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?q=80&w=1200&auto=format&fit=crop" alt="The Last Light Jacket" /></div>
+            <div class="card-meta"><h3>The Last Light Jacket</h3><span>₱ 38,900</span></div>
+            <span class="card-no">№ 05</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EDITORIAL ░░ -->
+    <section class="editorial" id="editorial">
+      <figure class="editorial-media" data-parallax>
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1800&auto=format&fit=crop" alt="Editorial" />
+      </figure>
+      <h2 class="editorial-title">
+        <span class="line"><span class="word">Cut&nbsp;in</span></span>
+        <span class="line"><span class="word"><em>candlelight,</em></span></span>
+        <span class="line"><span class="word">worn&nbsp;at&nbsp;dusk.</span></span>
+      </h2>
+      <p class="editorial-caption reveal-up">Autumn Quiet — editorial № 04, photographed in a borrowed apartment, Rue de Sévigné.</p>
+    </section>
+
+    <!-- ░░ THE PIECE — sticky product feature ░░ -->
+    <section class="piece" id="piece">
+      <div class="piece-sticky">
+        <figure class="piece-media">
+          <img id="pieceImg" src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?q=80&w=1400&auto=format&fit=crop" alt="The Vestige Coat" />
+        </figure>
+        <div class="piece-copy">
+          <span class="piece-kicker">Signature — № 01</span>
+          <h2 class="piece-title">The Vestige<br/><em>Coat</em></h2>
+          <div class="piece-details">
+            <p data-step>Double-faced wool, brushed until it forgets it was ever thread.</p>
+            <p data-step>Brass closures cast from a 1962 letter opener.</p>
+            <p data-step>Edition of forty-eight. Each numbered by hand.</p>
+          </div>
+          <a class="piece-cta" href="#" data-hover>Acquire — ₱ 42,800</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ LOOKBOOK ░░ -->
+    <section class="lookbook">
+      <h2 class="section-title reveal-up">Lookbook</h2>
+      <div class="lookbook-grid" id="lookGrid">
+        <figure class="look" data-depth="0.06"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" alt="" /></figure>
+        <figure class="look" data-depth="0.12"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1000&auto=format&fit=crop" alt="" /></figure>
+        <figure class="look" data-depth="0.04"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop" alt="" /></figure>
+        <figure class="look" data-depth="0.10"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1000&auto=format&fit=crop" alt="" /></figure>
+      </div>
+    </section>
+
+    <!-- ░░ OUTRO / FOOTER ░░ -->
+    <footer class="outro">
+      <h2 class="outro-title">
+        <span class="line"><span class="word">Sartorique</span></span>
+      </h2>
+      <p class="outro-line reveal-up">Made slowly. Worn forever.</p>
+      <div class="outro-rule"></div>
+      <div class="outro-cols">
+        <div><h4>Visit</h4><p>14 Rue de Sévigné, Paris<br/>One Ayala, Makati</p></div>
+        <div><h4>Follow</h4><p><a href="#" data-hover>Instagram</a><br/><a href="#" data-hover>Are.na</a></p></div>
+        <div><h4>Write</h4><p><a href="#" data-hover>atelier@sartorique.com</a></p></div>
+      </div>
+      <span class="outro-copyright">© 2026 Sartorique — All silences reserved.</span>
+    </footer>
+
+  </main>
+
+  <script src="https://unpkg.com/lenis@1.3.21/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
